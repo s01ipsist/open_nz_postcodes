@@ -85,6 +85,7 @@ road_id,postcode,name,locality,city
 1947232,4977,Wahipai Close,Dannevirke,
 3083352,2113,Wahipaka Road,Rosehill,Papakura
 1813548,3691,Wahitapu Lane,Opoutere,Whangamata
+3086628,4198,Wahunga Street,Nuhaka,Nuhaka
 1821933,0630,Waiake Street,Torbay,Auckland
 1829021,2022,Waiana Avenue,Mangere Bridge,Auckland
 1774311,9495,Waianakarua Road,"Herbert,Kakanui","Herbert,Oamaru"
@@ -470,6 +471,7 @@ road_id,postcode,name,locality,city
 1819117,0372,Waimata Road,Mamaranui,Dargaville
 1802060,4010,Waimata Road,Whataupoko,Gisborne
 3006915,,Waimata Valley Road,"Makauri,Tauwhareparae,Waimata","Gisborne,Tolaga Bay,Waimata"
+3086631,4110,Waimate Avenue,Te Awa,Napier
 1812205,3420,Waimate Crescent,Tokoroa,
 3052729,,Waimate Highway,"Glenavy,Makikihi,Morven,Otaio,Pareora,Saint Andrews,Waimate","Pareora,Saint Andrews,Waimate"
 3053344,7978,Waimate Hunter Road,"Hunter,Makikihi,Waimate",Waimate
@@ -1164,6 +1166,7 @@ road_id,postcode,name,locality,city
 1840814,3500,Wakatere Place,Thames,
 1840517,5510,Waka Tete Place,Waitarere,Levin
 1771676,9300,Wakatipu Heights,Queenstown,
+3086589,3200,Wakatipu Lane,Baverstock,Hamilton
 1824835,1022,Wakatipu Street,Point Chevalier,Auckland
 1772010,9022,Wakatipu Street,Ravensbourne,Dunedin
 1786767,8081,Wakatu Avenue,Moncks Bay,Christchurch
@@ -1420,6 +1423,7 @@ road_id,postcode,name,locality,city
 1815655,3120,Walnut Grove,Whakatane,
 1821898,0630,Walnut Lane,Browns Bay,Auckland
 1842269,5713,Walnut Lane,Carterton,
+3086575,5712,Walnut Lane,Greytown,Greytown
 3080643,0293,Walnut Lane,Haruru,
 1790989,7201,Walnut Lane,Islington,Blenheim
 1774382,9304,Walnut Lane,Lake Hayes,Queenstown
@@ -3043,6 +3047,7 @@ road_id,postcode,name,locality,city
 3081684,0614,Wharara Lane,Massey,Auckland
 3082399,2578,Wharariki Court,Karaka,Papakura
 3084581,0985,Wharariki Crescent,Warkworth,
+3086622,7091,Wharariki Place,Brightwater,Brightwater
 1818188,4591,Wharariki Road,Moeawatea,Waverley
 1789298,7073,Wharariki Road,Puponga,Collingwood
 1830719,0293,Wharau Road,Kerikeri,
@@ -4091,6 +4096,7 @@ road_id,postcode,name,locality,city
 1820963,0920,Wilson Avenue,Kawau Island,
 1771863,9012,Wilson Avenue,Saint Clair,Dunedin
 3037005,7195,Wilson Bay,"Te Rawa,Wilson Bay",Marlborough Sounds
+3086593,7410,Wilson Crescent,Amberley,Amberley
 1799572,4412,Wilson Crescent,Highbury,Palmerston North
 1790653,7805,Wilson Crescent,Karoro,Greymouth
 1788705,7120,Wilson Crescent,Motueka,
@@ -4698,6 +4704,7 @@ road_id,postcode,name,locality,city
 1803703,7604,Woodland Lane,Prebbleton,
 1840510,5014,Woodland Mews,Wainuiomata,Lower Hutt
 1779505,7020,Woodland Place,Richmond,
+3086594,7882,Woodland Rise,"Dillmanstown,Turiwhate","Greymouth,Kumara"
 1794627,6037,Woodland Road,Johnsonville,Wellington
 1833054,0185,Woodland Road,Kauri,
 1833379,0588,Woodland Road,Maungaturoto,

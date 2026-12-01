@@ -679,6 +679,7 @@ road_id,postcode,name,locality,city
 1796638,4691,Tangiwai Station Road,Tangiwai,Ohakune
 1839839,7612,Tangiwai Street,Pegasus,
 1838227,7892,Tanglefern Row,Virgin Flat,Cape Foulwind
+3086639,0814,Tangler Crescent,Westgate,Auckland
 1828018,2014,Tanglewood Place,Cockle Bay,Auckland
 1795180,5871,Tanglewood Road,Bideford,Masterton
 1784418,8061,Tangmere Place,Burwood,Christchurch
@@ -1329,6 +1330,7 @@ road_id,postcode,name,locality,city
 1840055,0573,Tawa Avenue,Kaiwaka,
 1829085,2102,Tawa Crescent,Manurewa,Auckland
 1829626,0632,Tawa Drive,"Albany,Rosedale",Auckland
+3086572,7281,Tawa Endeavour Inlet Bay,"Onapua Bay,Tawa Bay",Picton
 3084865,3010,Tawaenga Way,Owhata,Rotorua
 1814837,3910,Tawa Heights,Te Kuiti,
 1815444,3112,Tawai Dell,Pyes Pa,Tauranga
@@ -1672,6 +1674,7 @@ road_id,postcode,name,locality,city
 3085773,7201,Te Ara Mataora,Witherlea,Blenheim
 3082688,4120,Te Ara Matipou,Frimley,Hastings
 3086011,4335,Te Ara Matuku,Okato,Okato
+3086581,2013,Te Ara Maumahara,"East Tamaki,Golflands,Huntington Park",Auckland
 3082729,4120,Te Ara Moeke,Flaxmere,Hastings
 3085951,2578,Te Ara Ngaakooroa,Karaka,Papakura
 1840989,3118,Te Aranga Drive,Papamoa Beach,Papamoa
@@ -1703,6 +1706,7 @@ road_id,postcode,name,locality,city
 3083000,5012,Te Ara o Ripeka Wharawhara,Petone,Lower Hutt
 3083437,5014,Te Ara o Roimata,Wainuiomata,Lower Hutt
 3082044,3176,Te Ara o Tahataharoa,Te Puna,Tauranga
+3086579,3177,Te Ara o Tahawai,Tahawai,Tahawai
 3083439,5019,Te Ara o Tahumate,Stokes Valley,Lower Hutt
 3083432,5011,Te Ara o Takapu,Taita,Lower Hutt
 3086536,4930,Te Ara O Tauarohaki,Dannevirke,Dannevirke
@@ -2522,6 +2526,7 @@ road_id,postcode,name,locality,city
 3061886,3110,Te Reti Views,Judea,Tauranga
 3000109,0110,Te Rewarewa Roadway,Raumanga,Whangarei
 1798124,4474,Te Rewa Road,Opiki,Palmerston North
+3086578,3118,Tere Way,Papamoa Beach,Papamoa
 1795891,3334,Te Rewha Street,Turangi,
 1820138,0496,Te Riha Roadway,Pawarenga,
 1816908,4312,Te Rima Place,Bell Block,New Plymouth
@@ -2877,6 +2882,7 @@ road_id,postcode,name,locality,city
 3055892,0632,The Avenue,"Albany,Lucas Heights",Auckland
 1799299,9371,The Avenue,Arrowtown,
 1779596,7392,The Avenue,Culverden,
+3086609,5712,The Avenue,Greytown,Greytown
 1807712,3210,The Avenue,Harrowfield,Hamilton
 3055888,5510,The Avenue,Levin,
 1825344,,The Avenue,"Lynfield,Mount Roskill",Auckland
@@ -3413,6 +3419,7 @@ road_id,postcode,name,locality,city
 1785461,8025,Thornlea Place,Halswell,Christchurch
 1787530,7610,Thornley Place,Woodend,
 3024559,5022,Thornley Street,Titahi Bay,Porirua
+3086588,7193,Thornley Way,"Canoe Bay,Squally Cove",Marlborough Sounds
 1823591,0602,Thornlow Street,Glendene,Auckland
 1985187,9024,Thornly Park Avenue,Mosgiel,
 3081397,5510,Thorn Place,Levin,
@@ -5130,6 +5137,7 @@ road_id,postcode,name,locality,city
 1824130,1021,Tuarangi Road,Grey Lynn,Auckland
 3037040,7700,Tuarangi Road,Netherby,Ashburton
 1810695,3010,Tuara Place,Rotorua,
+3086569,8051,Tuarima Crescent,Redwood,Christchurch
 3078965,2113,Tuarongo Road,Karaka,Papakura
 3084295,0295,Tuaru Road,Kaeo,
 1804825,4977,Tua Street,Ormondville,
@@ -5493,6 +5501,7 @@ road_id,postcode,name,locality,city
 3083334,1041,Tupuka Lane,Mount Roskill,Auckland
 3083566,3288,Tupuke Lane,Horotiu,Hamilton
 3083794,3218,Tupuna Drive,Temple View,Hamilton
+3086626,7091,Tupuna Way,Brightwater,Brightwater
 3081316,0612,Tupu Place,Swanson,Auckland
 3083798,3218,Tupuranga Lane,Temple View,Hamilton
 3079477,0810,Tuputupu Drive,Kumeu,

@@ -3065,6 +3065,7 @@ road_id,postcode,name,locality,city
 1776793,9730,Plantation Street,Lumsden,
 1850851,0931,Plantation Terrace,Orewa,
 3048860,3187,Plantation Way,Papamoa,
+3086644,0814,Planter Crescent,Westgate,Auckland
 1785186,7471,Plaskett Road,Fernside,Rangiora
 1788070,7830,Plaskett Street,Reefton,
 1803469,4130,Plassey Street,Havelock North,
@@ -3146,6 +3147,7 @@ road_id,postcode,name,locality,city
 3080272,4102,Plumtree Lane,Clive,
 1841626,7011,Plumtree Lane,Stoke,Nelson
 3081442,5810,Plum Tree Lane,Solway,Masterton
+3086577,5712,Plum Way,Greytown,Greytown
 1787143,8022,Plumwood Lane,Cashmere,Christchurch
 3022502,2104,Plunket Avenue,"Manukau,Papatoetoe,Wiri",Auckland
 1793334,5012,Plunket Avenue,Petone,Lower Hutt
@@ -3542,6 +3544,7 @@ road_id,postcode,name,locality,city
 1781696,7910,Poplar Street,Gleniti,Timaru
 1802257,4010,Poplar Street,Mangapapa,Gisborne
 1806432,3510,Poplar Street,Whitianga,
+3086619,8042,Poplar Way View,Yaldhurst,Christchurch
 1841005,2112,Popokatea Drive,Takanini,Auckland
 3085672,5018,Pōpokotea Lane,Heretaunga,Upper Hutt
 3069860,4274,Poporangi Road,"Kereru,Tikokino","Hastings,Tikokino"
@@ -4454,6 +4457,7 @@ road_id,postcode,name,locality,city
 1840386,3691,Pukeko Way,Whiritoa,Waihi
 1835536,9383,Pukekowhai Drive,Queensberry,Cromwell
 1804975,4112,Pukekura Place,Taradale,Napier
+3086591,0473,Pukekura Rise,Waima,Kaikohe
 1803548,4178,Pukekura Settlement Road,Poukawa,
 1816493,4387,Pukemahoe Road,Purangi,Tarata
 3085265,3496,Pukemako Lane,Te Miro,Cambridge

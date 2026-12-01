@@ -2165,6 +2165,7 @@ road_id,postcode,name,locality,city
 3084208,9382,Berry Farm Drive,Wanaka,
 3078525,7020,Berryfield Drive,"Appleby,Richmond",Richmond
 3085192,8051,Berryfields Avenue,Harewood,Christchurch
+3086576,5712,Berry Grove,Greytown,Greytown
 1788313,7011,Berry Lane,Stoke,Nelson
 3040314,3772,Berrymans Access Road,"Huntly,Lake Waahi",Huntly
 1833540,4410,Berrymans Lane,Palmerston North,
@@ -2949,6 +2950,7 @@ road_id,postcode,name,locality,city
 1800217,5010,Bloomfield Terrace,Hutt Central,Lower Hutt
 1794173,6037,Bloomsbury Grove,Newlands,Wellington
 3084973,3474,Blossom Close,Matamata,Matamata
+3086600,9382,Blossom Court,Wanaka,Wanaka
 1784512,8053,Blossomdale Place,Bishopdale,Christchurch
 1839316,3118,Blossom Grove,Papamoa Beach,Papamoa
 1805754,8042,Blossom Lady Lane,Templeton,Christchurch
@@ -3709,6 +3711,7 @@ road_id,postcode,name,locality,city
 1787126,8083,Brackenfield Place,Parklands,Christchurch
 3067343,9810,Bracken Gable,Rosedale,Invercargill
 1840094,3112,Bracken Mews,Pyes Pa,Tauranga
+3086615,5781,Brackenridge Lane,Martinborough,Martinborough
 3016066,6037,Bracken Road,"Newlands,Paparangi",Wellington
 1812422,3330,Bracken Row,Rangatira Park,Taupo
 1771446,9302,Bracken Street,Arrowtown,
@@ -5454,6 +5457,7 @@ road_id,postcode,name,locality,city
 1842718,4775,Bush Lane,Feilding,
 1838786,0573,Bush Lane,Mangawhai,
 1826239,0112,Bush Lane,Te Kamo,Whangarei
+3086634,8025,Bush Lily Lane,Halswell,Christchurch
 3042682,4078,Bush Loop Road,"Bartletts,Mahia,Morere","Mahia,Nuhaka"
 1781511,7992,Bushman Road,Peel Forest,Mount Peel
 1830363,2583,Bushmere Drive,Hunua,

@@ -360,6 +360,7 @@ road_id,postcode,name,locality,city
 1828045,2023,Sandra Avenue,Otara,Auckland
 1789422,7096,Sandra Road,Golden Downs,Wakefield
 1783459,8062,Sandra Street,South New Brighton,Christchurch
+3086617,3118,Sandridge Lane,Papamoa Beach,Papamoa
 1798795,4894,Sandridge Road,"Bulls,Santoft",Bulls
 1837464,7183,Sandridge Terrace,Pohara,Takaka
 1828046,2019,Sandrine Avenue,Clover Park,Auckland
@@ -1308,6 +1309,7 @@ road_id,postcode,name,locality,city
 1804391,4273,Sedgwick Street,Tikokino,
 1786863,8025,Sedgwick Way,Westmorland,Christchurch
 3086472,9371,Sedulous Street,Gibbston,Queenstown
+3086643,0814,Seedling Close,Westgate,Auckland
 3081547,2019,Seelie Court,Flat Bush,Auckland
 3081301,8025,Seelster Lane,Halswell,Christchurch
 3080352,3791,Seetal Gill Lane,Taupiri,
@@ -5492,6 +5494,7 @@ road_id,postcode,name,locality,city
 1834564,0420,Sunset Heights,Cable Bay,
 1839681,7893,Sunset Heights Road,Karamea,
 1770133,9300,Sunset Lane,Queenstown,
+3086620,8042,Sunset Lane,Yaldhurst,Christchurch
 1801752,4574,Sunset Parade,Kai Iwi,Whanganui
 1833022,0174,Sunset Parade,Parua Bay,
 1792380,5026,Sunset Parade,Plimmerton,Porirua
@@ -5601,6 +5604,7 @@ road_id,postcode,name,locality,city
 1837433,4010,Susan Place,Lytton West,Gisborne
 1810634,3015,Susan Street,Pukehangi,Rotorua
 1806528,3620,Susan Street,Whangamata,
+3086586,3129,Sussex Drive,Katikati,Katikati
 3086420,9793,Sussex Loop,Kingston,Kingston
 1826154,0112,Sussex Place,Te Kamo,Whangarei
 1797022,4501,Sussex Road,Springvale,Whanganui
