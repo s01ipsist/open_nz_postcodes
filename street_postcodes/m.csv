@@ -532,6 +532,7 @@ road_id,postcode,name,locality,city
 1794962,5810,Mahunga Drive,Lansdowne,Masterton
 1841117,5884,Mahupuku Road,Longbush,
 1795654,5712,Mahupuku Street,Greytown,
+3086630,4110,Mahurangi Crescent,Te Awa,Napier
 3009671,,Mahurangi East Road,"Algies Bay,Snells Beach,Warkworth",
 3047679,0983,Mahurangi Heads,Mahurangi East,Warkworth
 1820915,0910,Mahurangi Street,Warkworth,
@@ -881,6 +882,7 @@ road_id,postcode,name,locality,city
 1841340,9305,Makomako Road,Wanaka,
 1795697,5510,Mako Mako Road,Levin,
 1807407,3204,Makomako Street,Frankton,Hamilton
+3086637,4330,Makomako Street,Inglewood,Inglewood
 1801031,4991,Makomako Street,Pongaroa,
 3081973,7608,Makonui Road,Lincoln,
 1799004,4794,Makopua Road,Taoroa Junction,Taihape
@@ -1012,6 +1014,7 @@ road_id,postcode,name,locality,city
 1791118,7274,Malthouse Road,Riverlands,
 1837336,4815,Malthus Place,Foxton Beach,Foxton
 3079740,3112,Maluma Close,Ohauiti,Tauranga
+3086601,9382,Malus Road,Wanaka,Wanaka
 1789605,7010,Malvern Avenue,Atawhai,Nelson
 3067968,,Malvern Hills Road,"Coalgate,Sheffield",
 1774201,9024,Malvern Place,Mosgiel,
@@ -1726,6 +1729,7 @@ road_id,postcode,name,locality,city
 1842583,0593,Manurere Rise,Tinopai,
 1784103,8042,Manurere Street,Hei Hei,Christchurch
 1793481,5014,Manurewa Grove,Wainuiomata,Lower Hutt
+3086627,4182,Manu Rise,Eskdale,Napier
 1818294,3987,Manu Road,Maniaiti / Benneydale,Te Kuiti
 1817525,4671,Manu Road,Okaiawa,Hawera
 1809971,3982,Manu Road,Rangitoto,Te Kuiti
@@ -3229,6 +3233,7 @@ road_id,postcode,name,locality,city
 1814701,3110,Matua Road,Matua,Tauranga
 1776686,9879,Matua Road,Otatara,Invercargill
 3082760,3218,Matua Street,Temple View,Hamilton
+3086625,7091,Matua Way,Brightwater,Brightwater
 1816087,3110,Matua Way,Matua,Tauranga
 1838699,2025,Matuhi Grove,Papatoetoe,Auckland
 1822835,0612,Matuhi Rise,Henderson,Auckland
@@ -6230,6 +6235,7 @@ road_id,postcode,name,locality,city
 1814421,3204,Monique Place,Dinsdale,Hamilton
 1840875,2016,Monique Place,Flat Bush,Auckland
 1832569,2016,Monivea Place,East Tamaki Heights,Auckland
+3086571,7281,Monkey Bay,"Monkey Bay,Queen Charlotte Sound / Totaranui,Whatamango Bay",Picton
 1775756,9881,Monkey Island Road,Orepuki,Riverton/Aparima
 1801937,4077,Monkhouse Street,Tolaga Bay,
 1818896,0178,Monk Road,Mangapai,Whangarei
@@ -6850,6 +6856,7 @@ road_id,postcode,name,locality,city
 1809354,3118,Motiti Road,Papamoa Beach,Papamoa
 1840368,0910,Motiti Street,Warkworth,
 1806346,3620,Motiti Street,Whangamata,
+3086582,3176,Motiti View,Minden,Minden
 1814908,3010,Motoi Place,Ngongotaha,Rotorua
 3050083,2571,Mott Lane,Whitford,
 1802496,3196,Mottram Road,Nukuhou,
@@ -7329,6 +7336,7 @@ road_id,postcode,name,locality,city
 1802649,4081,Mulligan Road,Waipiro,Ruatoria
 1781079,7778,Mulligans Road,Maronan,Ashburton
 1800876,4500,Mulligan Street,Whanganui,
+3086638,4330,Mulligan Way,Inglewood,Inglewood
 1828182,2582,Mullins Road,Ardmore,Papakura
 1787184,8083,Mullion Lane,Burwood,Christchurch
 1802460,4071,Mullooly Road,Waipaoa,Gisborne

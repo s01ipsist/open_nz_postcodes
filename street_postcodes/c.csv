@@ -1604,6 +1604,7 @@ road_id,postcode,name,locality,city
 1824850,1051,Celtic Crescent,Ellerslie,Auckland
 1841568,0510,Celtic Place,Waipu,
 1837966,5032,Celtic Way,Paraparaumu,
+3086608,7615,Celtic Way,Rolleston,Rolleston
 1790699,7882,Cement Lead Road,Blue Spur,Hokitika
 1781778,7910,Cemetery Hill,Kensington,Timaru
 1837991,7984,Cemetery Road,Albury,
@@ -2322,6 +2323,7 @@ road_id,postcode,name,locality,city
 1784797,8051,Cherrywood Place,Redwood,Christchurch
 1810817,3015,Cherrywood Place,Western Heights,Rotorua
 3080216,0571,Cherrywood Rise,Paparoa,
+3086599,9382,Cherrywood Road,Wanaka,Wanaka
 1807856,3200,Cherrywood Street,Pukete,Hamilton
 1798551,4414,Chertsey Court,Roslyn,Palmerston North
 3004771,7777,Chertsey Kyle Road,"Chertsey,Pendarves",Ashburton
@@ -3012,6 +3014,7 @@ road_id,postcode,name,locality,city
 1822860,0612,Claude Brookes Drive,Henderson,Auckland
 3048315,8025,Claude Hendry Lane,"Hoon Hay,Somerfield",Christchurch
 3001899,3216,Claudelands Road,"Hamilton Central,Hamilton East",Hamilton
+3086605,9382,Claude Lane,Lake Hawea,Lake Hawea
 1825593,1023,Claude Road,"Epsom,Greenlane",Auckland
 1811036,3771,Claude Road,Glen Afton,Huntly
 1828791,2102,Claude Road,"Hillpark,Manurewa East",Auckland
@@ -5121,6 +5124,7 @@ road_id,postcode,name,locality,city
 1812271,3420,Cramond Street,Tokoroa,
 1842930,7630,Crampton Close,Kaiapoi,
 1832446,0931,Crampton Court,Orewa,
+3086592,7410,Crampton Crescent,Amberley,Amberley
 1828492,2102,Crampton Place,Manurewa,Auckland
 1777915,9689,Crampton Road,Opio,Otautau
 1787982,7830,Crampton Road,Reefton,

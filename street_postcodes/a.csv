@@ -726,6 +726,7 @@ road_id,postcode,name,locality,city
 3077586,2016,Alan John Place,East Tamaki Heights,Auckland
 1798100,5510,Alan Lindsay Avenue,Waitarere Beach,Levin
 1842971,3493,Alan Livingston Drive,Cambridge,
+3086606,4410,Alan Miers Way,Fitzherbert,Palmerston North
 3057960,1081,Alan Murray Lane,Oneroa,Waiheke Island
 1802990,9371,Alan Reids Road,"Coronet Peak,Speargrass Flat",Queenstown
 1799269,4414,Alan Street,Palmerston North,
@@ -1438,6 +1439,7 @@ road_id,postcode,name,locality,city
 1824356,1025,Ambrose Street,Mount Albert,Auckland
 3080118,0612,Ambrosia Avenue,Henderson,Auckland
 1841775,8025,Ambrosia Lane,Aidanfield,Christchurch
+3086611,5712,Ambrosia Lane,Greytown,Greytown
 3082329,7020,Ambrosia Street,Appleby,Richmond
 1792110,5022,Ambulance Drive,Kenepuru,Porirua
 1825352,1023,Ambury Avenue,Royal Oak,Auckland
@@ -1500,6 +1502,7 @@ road_id,postcode,name,locality,city
 1798825,4894,Amon Street,Parewanui,Tangimoana
 1805856,3072,Amoore Road,Mamaku,
 1807873,3889,Amopo Street,Kawhia,
+3086629,7614,Amorak Avenue,Rolleston,Rolleston
 1821030,0932,Amorino Drive,Red Beach,
 1805393,3330,Amoroa Place,Acacia Bay,Taupo
 1787025,7472,Amors Road,Sefton,
@@ -2239,6 +2242,7 @@ road_id,postcode,name,locality,city
 1830488,2578,Arana Drive,Karaka,Papakura
 1833325,0376,Aranga Beach Road,Aranga,
 1819125,0376,Aranga Coast Road,Aranga,
+3086640,0782,Ara Ngahiri,Westgate,Auckland
 1839060,0230,Aranga Road,Kerikeri,
 1819126,0376,Aranga Station Road,"Aranga,Kaihu",
 1839682,5010,Aran More Place,Belmont,Lower Hutt
@@ -2262,6 +2266,7 @@ road_id,postcode,name,locality,city
 3084465,3119,Ara O Ngaupari,Te Puke,
 3082850,7025,Ara o Paki Paki,Wakefield,
 3083965,7022,Ara o Puihi,Brightwater,
+3086574,7020,Ara O Pukerua,Hope,Richmond
 3081489,7020,Ara o Tama Ariki,Richmond,
 3081490,7020,Ara o Te Atiawa,Richmond,
 3083165,3119,Ara o Te Pohue,Te Puke,
@@ -2275,6 +2280,7 @@ road_id,postcode,name,locality,city
 3082680,5028,Ara Paiwhenua,Tawa,Wellington
 1819366,0593,Arapaoa Road,Tinopai,
 3081732,2110,Arapapa Road,Papakura,
+3086641,0814,Ara Parareka,Westgate,Auckland
 3085542,5028,Ara Paripari,Tawa,Wellington
 1803035,4189,Arapata Road,Raupunga,
 1795712,4779,Arapata Road,Waituna West,Feilding
@@ -2392,6 +2398,7 @@ road_id,postcode,name,locality,city
 1828232,2102,Arbor Close,Manurewa,Auckland
 3084537,7614,Arbor Green Boulevard,Rolleston,
 3083897,8083,Arbor Grove,Kainga,Christchurch
+3086616,8083,Arbor Grove,Kainga,Christchurch
 3079604,9371,Arbor Lane,Mount Creighton,Queenstown
 1789791,7020,Arbor-Lea Avenue,Richmond,
 1842793,5794,Arbor Place,Greytown,
@@ -3512,6 +3519,7 @@ road_id,postcode,name,locality,city
 1816779,4312,Autere Street,Strandon,New Plymouth
 1831218,0602,Autumn Avenue,Glen Eden,Auckland
 3079240,0616,Autumn Blaze Street,Hobsonville,Auckland
+3086598,9382,Autumn Drive,Wanaka,Wanaka
 1784864,8052,Autumn Place,Mairehau,Christchurch
 1838569,3112,Autumn Place,Ohauiti,Tauranga
 1825570,1061,Autumn Place,Penrose,Auckland
@@ -3814,6 +3822,7 @@ road_id,postcode,name,locality,city
 1826946,2684,Awhitu Gully Road,Manukau Heads,Awhitu
 3018591,,Awhitu Road,"Awhitu,Karioitahi,Pollok,Waiuku","Awhitu,Pollok,Waiuku"
 1837310,0295,Awhitu Road,Kerikeri,
+3086624,7091,Awhi Way,Brightwater,Brightwater
 3083194,2578,Awhi Way,Karaka,Papakura
 1838902,9571,Awikiki Road,Roxburgh East,Roxburgh
 1789403,7096,Axe Road,Golden Downs,Wakefield
