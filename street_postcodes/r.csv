@@ -958,6 +958,7 @@ road_id,postcode,name,locality,city
 3080941,2019,Rathmines Road,Flat Bush,Auckland
 1786482,7910,Rathmore Street,"Highfield,West End",Timaru
 1829933,0632,Rathmullen Place,Pinehill,Auckland
+3086720,9305,Rath Place,Albert Town,Wanaka
 3082730,4120,Ratima Avenue,Flaxmere,Hastings
 1809550,3120,Ratima Place,Whakatane,
 3086266,7282,Ratimera Bay,"Ratimera Bay,Ruakaka Bay",Marlborough Sounds
@@ -3566,6 +3567,7 @@ road_id,postcode,name,locality,city
 1832173,2014,Rosetta Court,Shelly Park,Auckland
 3083091,0932,Rosetta Lane,Wainui,
 3050441,5032,Rosetta Road,"Raumati Beach,Raumati South",Paraparaumu
+3086711,8052,Rosetta Street,Marshland,Christchurch
 1829832,0618,Rosetti Rise,West Harbour,Auckland
 3084602,8052,Rosevale Close,Mairehau,Christchurch
 1788760,7020,Rosevale Place,Richmond,
@@ -4126,6 +4128,7 @@ road_id,postcode,name,locality,city
 3062533,7883,Ruatapu Road,"Hokitika,Ruatapu",
 3049931,7883,Ruatapu-Ross Road,"Ross,Ruatapu,Totara River","Ross,Ruatapu"
 1818717,0230,Ruatara Drive,Kerikeri,
+3086689,0171,Ruatara Street,Ruakaka,Ruakaka
 1840660,4986,Ruatea Road,Alfredton,Eketahuna
 1831372,0618,Ruatea Street,Whenuapai,Auckland
 1821705,4696,Ruatiti Airstrip Road,Orautoha,Raetihi
@@ -4247,6 +4250,7 @@ road_id,postcode,name,locality,city
 1776859,9872,Rule Road,Hedgehope,Invercargill
 1786307,7777,Rules Road,Pendarves,Ashburton
 3081483,0482,Rules Way,Kaitaia,
+3086673,9305,Rumbling Burn Close,Wanaka,Wanaka
 3081660,3210,Rumbold Close,Chartwell,Hamilton
 1792995,5011,Rumgay Street,Fairfield,Lower Hutt
 3086475,9371,Rum Lane,Gibbston,Queenstown

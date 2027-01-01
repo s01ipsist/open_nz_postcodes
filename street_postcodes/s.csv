@@ -249,8 +249,10 @@ road_id,postcode,name,locality,city
 1772436,9012,Samuel Street,South Dunedin,Dunedin
 1815821,3110,Samuel Way,Judea,Tauranga
 3078717,0230,Samuel Way,Kerikeri,
+3086691,0171,Samuel Way,Ruakaka,Ruakaka
 1799663,5024,Samwell Drive,Whitby,Porirua
 1824778,1010,Sam Wrigley Street,Auckland Central,Auckland
+3086698,3281,Sanahs Road,Rototuna North,Hamilton
 1830058,0612,San Ambrosio Rise,Henderson,Auckland
 1833078,0612,San Angelo Court,Henderson,Auckland
 1830205,0612,San Antonio Way,Henderson,Auckland
@@ -986,6 +988,7 @@ road_id,postcode,name,locality,city
 1808008,3974,Scown Road,Otorohanga,
 1838660,0602,Scowns Way,Glendene,Auckland
 3078377,0616,Scramble Lane,Hobsonville,Auckland
+3086664,9371,Screening Lane,Jacks Point,Queenstown
 1820890,0793,Screen Road,Coatesville,
 1815161,3482,Scriveners Road,Lichfield,Putaruru
 1841551,,Scroggs Hill Road,"Allanton,Brighton,Scroggs Hill","Dunedin,Mosgiel"
@@ -2346,6 +2349,7 @@ road_id,postcode,name,locality,city
 1788350,7010,Silverbirch Grove,The Brook,Nelson
 1787152,7581,Silverbirch Lane,Duvauchelle,
 1831224,0612,Silver Birch Rise,Henderson,Auckland
+3086670,9305,Silver Burn Road,Wanaka,Wanaka
 1832304,2103,Silver Creek Road,Weymouth,Auckland
 1799623,4410,Silverdale Court,Terrace End,Palmerston North
 1783120,8061,Silverdale Place,Avonside,Christchurch
@@ -3108,6 +3112,7 @@ road_id,postcode,name,locality,city
 1783422,8014,Somme Street,St Albans,Christchurch
 3077585,2016,Sommet Place,East Tamaki Heights,Auckland
 1838928,0510,Somners Way,Waipu,
+3086701,3281,Sonals Close,Rototuna North,Hamilton
 3080803,2113,Soneri Close,Karaka,Papakura
 1832616,0982,Songbird Close,Snells Beach,
 3085822,9371,Songbird Lane,Jacks Point,Queenstown
@@ -3194,6 +3199,7 @@ road_id,postcode,name,locality,city
 1842327,3206,Southbrook Close,Glenview,Hamilton
 1785351,7400,Southbrook Road,Rangiora,
 1816059,3876,South Butler Road,Pirongia,
+3086680,3800,Southcombe Drive,Te Awamutu,Te Awamutu
 1779815,7481,South Crescent,Amberley,
 1771935,9077,Southdale Road,Ocean Grove,Dunedin
 3085718,4130,Southdown Crescent,Havelock North,Havelock North
@@ -4729,6 +4735,7 @@ road_id,postcode,name,locality,city
 1834943,2120,Stockmans Lane,Pukekohe,
 1812115,3371,Stockmans Road,Morrinsville,
 1817060,4388,Stockman Street,Everett Park,Inglewood
+3086665,9371,Stockpile Lane,Jacks Point,Queenstown
 3081085,6037,Stockport Grove,Churton Park,Wellington
 3085455,8051,Stock Road,Belfast,Christchurch
 1789108,7095,Stock Road,"Belgrove,Golden Downs",Wakefield
@@ -5446,6 +5453,7 @@ road_id,postcode,name,locality,city
 3034157,,Sunnynook Road,"Campbells Bay,Forrest Hill,Sunnynook,Totara Vale,Wairau Valley",Auckland
 1827743,2113,Sunnypark Avenue,"Opaheke,Rosehill",Papakura
 1825277,1042,Sunnyridge Place,Hillsborough,Auckland
+3086685,0992,Sunny Ridge Rise,Orewa,Orewa
 1832415,2025,Sunnyside Crescent,Papatoetoe,Auckland
 1839108,9305,Sunnyside Lane,Wanaka,
 1830970,0793,Sunnyside Road,"Coatesville,Dairy Flat",
