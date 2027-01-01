@@ -1035,6 +1035,7 @@ road_id,postcode,name,locality,city
 1788553,7182,Onahau Road,Puramahoi,Takaka
 1791186,7275,Onamalutu Road,Onamalutu,Wairau Valley
 3086573,7281,Onapua Bay,"Erie Bay,Onapua Bay,Tawa Bay",Picton
+3086710,7282,Onauku Bay,"Arapaoa Island,Onauku Bay",Marlborough Sounds
 1779383,7581,Onawe Flat Road,Duvauchelle,
 1782632,8013,Onawe Place,Mairehau,Christchurch
 1822729,0629,Ondine Place,Glenfield,Auckland
@@ -1095,6 +1096,7 @@ road_id,postcode,name,locality,city
 3081959,3118,Onepuu Way,Papamoa Beach,Papamoa
 1825987,0110,Onerahi Road,Onerahi,Whangarei
 3080752,3510,Onerere Drive,Whitianga,
+3086678,3495,Onerere Rise,Leamington,Cambridge
 1819529,,Oneriri Road,Kaiwaka,
 1833312,2013,Oneroa Road,East Tamaki,Auckland
 1819299,0391,Oneroa Road,Pouto,
@@ -1444,6 +1446,7 @@ road_id,postcode,name,locality,city
 3081331,2679,Orepunga Way,Waiau Pa,Pukekohe
 1828095,2585,Orere-Matingarahi Road,Orere Point,
 1828094,2585,Orere Point Road,Orere Point,
+3086669,9305,Ore Stream Way,Wanaka,Wanaka
 1802582,3199,Orete Forest Road,Waihau Bay,Te Kaha
 1802717,3199,Orete Point Road,Waihau Bay,Te Kaha
 1815930,3118,Oreti Crescent,Papamoa Beach,Papamoa

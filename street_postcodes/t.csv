@@ -852,6 +852,7 @@ road_id,postcode,name,locality,city
 3085177,3114,Tarakihi Lane,Omokoroa,Omokoroa
 1819676,0281,Tarakihi Road,Waiomio,Kawakawa
 3080157,0616,Tarakoi Road,Hobsonville,Auckland
+3086725,7999,Tara Lane,Ben Ohau,Twizel
 3082910,2102,Tara Lane,Manurewa,Auckland
 3078296,4122,Tara Lane,Parkvale,Hastings
 3024116,7875,Taramakau Highway,"Camerons,Kumara Junction",Greymouth
@@ -2137,6 +2138,7 @@ road_id,postcode,name,locality,city
 1808769,3116,Te Maire Street,Mount Maunganui,
 3044324,3993,Te Maire Valley Road,"Kirikau,Whanganui National Park","Taumarunui,Whanganui National Park"
 1826209,0110,Te Mai Road,Woodhill,Whangarei
+3086706,9320,Te Makataroa Street,Alexandra,Alexandra
 3085948,2113,Te Maketuu Road,Drury,Drury
 3085346,3129,Te Maki Close,Katikati,Katikati
 3069992,1081,Te Makiri Road,Onetangi,Waiheke Island
@@ -2740,6 +2742,7 @@ road_id,postcode,name,locality,city
 1842088,0174,Te Waiariki Way,Tamaterau,Whangarei
 1832472,0473,Te Waiarohia Road,Omapere,Kaikohe
 1839826,7612,Te Waihora Street,Pegasus,
+3086683,3411,Te Waihou Street,"Lichfield,Putaruru",Putaruru
 1830521,0110,Te Waiiti Place,Raumanga,Whangarei
 1798072,3197,Te Waiiti Road,Torere,Opotiki
 1842075,7674,Te Waikare Street,Lincoln,
@@ -3305,6 +3308,7 @@ road_id,postcode,name,locality,city
 1809496,3120,Thompson Crescent,Whakatane,
 1838312,3118,Thompson Drive,Papamoa Beach,Papamoa
 3024198,5024,Thompson Grove,Ranui,Porirua
+3086697,3385,Thompson Lane,Acacia Bay,Taupo
 1791127,5018,Thompson Lane,Upper Hutt Central,Upper Hutt
 1829625,1060,Thompson Park Road,Mount Wellington,Auckland
 1791255,7281,Thompson Place,Anakiwa,Linkwater
@@ -3554,6 +3558,7 @@ road_id,postcode,name,locality,city
 1812202,3420,Tieke Place,Tokoroa,
 1817994,4392,Tieke Road,Whanganui National Park,
 1796099,5036,Tieko Street,Otaihanga,Paraparaumu
+3086668,9305,Tiel Creek Lane,Wanaka,Wanaka
 1838892,2110,Tiel Lane,Papakura,
 1784033,8042,Tie Place,Wigram,Christchurch
 1814109,3118,Tierra Place,Papamoa Beach,Papamoa
@@ -3685,6 +3690,7 @@ road_id,postcode,name,locality,city
 1783542,7972,Timaunga Road,Maungati,Southburn
 1842150,9382,Timber Creek Rise,Wanaka,
 1842534,0932,Timberland Drive,Silverdale,
+3086702,7610,Timberland Drive,Woodend,Woodend
 1839329,8083,Timberlands Terrace,Parklands,Christchurch
 1814100,2022,Timberly Road,Mangere,Auckland
 1981097,0618,Timbermill Road,Whenuapai,Auckland
@@ -3707,6 +3713,7 @@ road_id,postcode,name,locality,city
 1799772,5810,Timms Place,Kuripuni,Masterton
 1833008,0632,Timnath Serah Avenue,Albany Heights,Auckland
 1816109,3178,Timon Drive,Tahawai,
+3086682,3434,Timo Street,Cambridge,Cambridge
 1824539,1026,Timothy Place,Avondale,Auckland
 1786875,8042,Timothy Place,Wigram,Christchurch
 3086218,5710,Timothy Way,Featherston,Featherston
@@ -4221,6 +4228,7 @@ road_id,postcode,name,locality,city
 1832711,2120,Tom Keven Way,Pukekohe,
 3086041,9371,Tomkies Crescent,Frankton,Queenstown
 1772756,9018,Tomkins Street,Green Island,Dunedin
+3086653,7614,Tom Lane,Rolleston,Rolleston
 1829265,2024,Tomlin Place,Mangere East,Auckland
 1839814,7612,Tomlinson Lane,Pegasus,
 1777379,9876,Tomlinson Road,Makarewa,Invercargill
@@ -4333,6 +4341,7 @@ road_id,postcode,name,locality,city
 1792425,5024,Toporoa View,Ascot Park,Porirua
 3085124,9371,Top Paddock Lane,Jacks Point,Queenstown
 3045101,7392,Top Pahau Ford Road,"Balmoral,Culverden,Tekoa Range","Balmoral,Culverden,Hanmer Springs"
+3086652,7676,Topping Place,Prebbleton,Prebbleton
 1977323,3510,Topping Place,Whitianga,
 1784997,7472,Toppings Road,Sefton,
 3027469,0478,Topps Access Road,Kaeo,
@@ -5473,6 +5482,7 @@ road_id,postcode,name,locality,city
 1809289,3110,Tupaea Place,Otumoetai,Tauranga
 1802168,4010,Tupaea Street,Awapuni,Gisborne
 3085190,4182,Tupai Place,Poraiti,Napier
+3086719,8025,Tūpakihi Street,Halswell,Christchurch
 1828435,2010,Tupaki Place,Pakuranga Heights,Auckland
 3026578,7871,Tu Papaku Road,"Barrytown,Paparoa National Park","Greymouth,Paparoa National Park"
 1810701,3010,Tupara Crescent,Kawaha Point,Rotorua
